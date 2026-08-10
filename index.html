@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نتائج امتحان شهادة الدراسة الثانوية العامة</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fcfcfc;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* الهيدر العلوي بنسق ألوان موقع توجيهي الأردني */
+        .top-banner {
+            width: 100%;
+            height: 10px;
+            background-color: #2a5333; /* الأخضر الغامق المعتمد */
+        }
+
+        .header-section {
+            text-align: center;
+            padding: 20px 10px;
+            width: 100%;
+            background-color: #f2f5f3;
+            border-bottom: 3px solid #2a5333;
+            box-sizing: border-box;
+        }
+
+        .header-section img {
+            width: 80px; /* الحجم المثالي والمطابق للموقع */
+            height: auto;
+            margin-bottom: 5px;
+        }
+
+        .header-section h1 {
+            font-size: 1.15rem;
+            color: #2a5333;
+            margin: 5px 0;
+            font-weight: bold;
+        }
+
+        .header-section h2 {
+            font-size: 1rem;
+            color: #555;
+            margin: 2px 0;
+            font-weight: normal;
+        }
+
+        .main-content {
+            width: 100%;
+            max-width: 480px;
+            padding: 20px 15px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .title-red {
+            color: #b22222;
+            font-size: 1.15rem;
+            font-weight: bold;
+            margin: 15px 0 5px 0;
+        }
+
+        .subtitle-red {
+            color: #b22222;
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin: 0 0 25px 0;
+        }
+
+        /* تفاصيل الطالب */
+        .student-details {
+            margin-bottom: 25px;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .detail-row {
+            margin: 6px 0;
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        .detail-label {
+            color: #333;
+        }
+
+        .detail-value {
+            font-weight: bold;
+            color: #111;
+        }
+
+        .score-highlight {
+            color: #2458a6;
+            font-weight: bold;
+        }
+
+        /* الجدول الكلاسيكي للوزارة */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            border: 1px solid #d3d3d3;
+            padding: 10px 5px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        th {
+            background-color: #f7f7f7;
+            color: #555;
+            font-weight: bold;
+        }
+
+        td {
+            background-color: #ffffff;
+            color: #444;
+        }
+
+        /* الملاحظة السفلية بالخط الأحمر */
+        .note-section {
+            color: #b22222;
+            font-size: 0.85rem;
+            font-weight: bold;
+            line-height: 1.5;
+            margin: 20px 0;
+            text-align: center;
+            padding: 0 10px;
+        }
+
+        /* الزر البني الذهبي المميز */
+        .btn-back {
+            background-color: #9d701a; /* لون الزر الأصلي */
+            color: white;
+            border: none;
+            padding: 10px 45px;
+            font-size: 0.95rem;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 15px 0 30px 0;
+            font-weight: bold;
+        }
+
+        /* الفوتر السفلي العريض باللون الأخضر الغامق */
+        .footer-banner {
+            width: 100%;
+            background-color: #2a5333;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px 10px;
+            box-sizing: border-box;
+            font-size: 0.8rem;
+            line-height: 1.6;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-banner"></div>
+
+    <div class="header-section">
+        <img src="logo.png" alt="شعار المملكة الأردنية الهاشمية">
+        <h1>المملكة الأردنية الهاشمية</h1>
+        <h2>وزارة التربية والتعليم</h2>
+    </div>
+
+    <div class="main-content">
+        <div class="title-red">نتائج امتحان شهادة الدراسة الثانوية العامة</div>
+        <div class="subtitle-red">لعام 2026</div>
+
+        <div class="student-details">
+            <div class="detail-row">
+                <span class="detail-label">رقم الجلوس :</span>
+                <span class="detail-value">130199</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">اسم الطالب :</span>
+                <span class="detail-value">هاشم درداح ناصر النعيمات</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">المجموع العام :</span>
+                <span class="detail-value score-highlight">669 من 700</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">المعدل :</span>
+                <span class="detail-value score-highlight">66.9</span>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 40%;">المبحث</th>
+                    <th>النهاية العظمى</th>
+                    <th>النهاية الصغرى</th>
+                    <th>العلامة المعتمدة</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>التربية الاسلامية تخصص</td>
+                    <td>175</td>
+                    <td>70</td>
+                    <td style="font-weight: bold;">175</td>
+                </tr>
+                <tr>
+                    <td>الرياضيات</td>
+                    <td>175</td>
+                    <td>70</td>
+                    <td style="font-weight: bold;">151</td>
+                </tr>
+                <tr>
+                    <td>علوم الارض والبيئة</td>
+                    <td>175</td>
+                    <td>70</td>
+                    <td style="font-weight: bold;">175</td>
+                </tr>
+                <tr>
+                    <td>العلوم الحياتية</td>
+                    <td>175</td>
+                    <td>70</td>
+                    <td style="font-weight: bold;">168</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="note-section">
+            * من شروط الالتحاق بالجامعات حصول الطالب على (50) بالمئة<br>على الأقل من النهاية العظمى لكل مبحث
+        </div>
+
+        <button class="btn-back" onclick="alert('الرجوع إلى الصفحة الرئيسية للخدمات الإلكترونية.')">رجوع</button>
+    </div>
+
+    <div class="footer-banner">
+        جميع الحقوق محفوظة © 2026 وزارة الاقتصاد الرقمي والريادة<br>تصميم و تطوير
+    </div>
+
+</body>
+</html>
